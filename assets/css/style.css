@@ -176,7 +176,7 @@ h1, h2, h3, h4 {
   white-space: nowrap;
 }
 .brand:hover { opacity: 1; }
-.brand span { color: var(--ink-faint); }
+.brand span { color: var(--accent); }
 
 .nav-links {
   display: flex;
@@ -192,7 +192,7 @@ h1, h2, h3, h4 {
   position: relative;
   padding-block: 0.35rem;
 }
-.nav-links a:hover { color: var(--ink); opacity: 1; }
+.nav-links a:hover { color: var(--accent); opacity: 1; }
 .nav-links a[aria-current="page"] { color: var(--ink); }
 .nav-links a[aria-current="page"]::after {
   content: "";
@@ -476,17 +476,19 @@ h1, h2, h3, h4 {
   gap: 0.5rem;
 }
 .poem-list li {
+  position: relative;
+  padding-left: 2.1rem;
   font-size: 1.15rem;
   line-height: 1.35;
   color: var(--ink);
   letter-spacing: -0.01em;
-  display: grid;
-  grid-template-columns: 2.1rem 1fr;
-  align-items: baseline;
 }
 .poem-list li::before {
   counter-increment: poem;
   content: counter(poem, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.34em;
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: var(--ink-faint);
@@ -675,5 +677,5 @@ h1, h2, h3, h4 {
   .nav-links li:last-child a { border-bottom: 0; }
   .nav-links a[aria-current="page"]::after { display: none; }
 
-  .poem-list li { grid-template-columns: 1.8rem 1fr; }
+  .poem-list li { padding-left: 1.9rem; }
 }

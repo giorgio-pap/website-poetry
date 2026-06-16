@@ -9,7 +9,7 @@
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "dark" ? "#15140f" : "#faf8f3");
+    if (meta) meta.setAttribute("content", theme === "dark" ? "#0a0a0a" : "#ffffff");
     var toggle = document.querySelector(".theme-toggle");
     if (toggle) {
       var isDark = theme === "dark";

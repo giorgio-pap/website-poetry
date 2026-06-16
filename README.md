@@ -13,7 +13,6 @@ Si può aprire localmente e pubblicare ovunque (è pensato per **GitHub Pages**)
 ├── index.html              Home
 ├── pubblicazioni/          Libri, poesie online, riviste, traduzioni
 ├── riconoscimenti/         Premi e menzioni
-├── contatti/               Contatti (email anti-spam via JS)
 ├── 404.html                Pagina di errore + redirect dei vecchi link Google
 ├── home-page/              Redirect dal vecchio URL  → /
 ├── english/                Redirect dal vecchio URL  → /  (sito ora solo in italiano)
@@ -79,7 +78,7 @@ Il vecchio sito Google Sites era già indicizzato. Per non perdere il posizionam
 - I vecchi indirizzi continuano a funzionare:
   - `/home-page`, `/english` → reindirizzano alla home
   - `/directories` → reindirizza a `/pubblicazioni/`
-  - `/pubblicazioni`, `/riconoscimenti`, `/contatti` → servite alle stesse URL
+  - `/pubblicazioni`, `/riconoscimenti` → servite alle stesse URL; `/contatti` → reindirizza alla home
   - qualsiasi altro vecchio link finisce su `404.html`, che prova a reindirizzare
     automaticamente e, in caso contrario, mostra i collegamenti principali.
 - **Verifica della proprietà:** il metodo più semplice con un dominio GoDaddy è il

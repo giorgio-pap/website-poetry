@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagina non trovata | Giorgio Papitto</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#faf8f3">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("gp-theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+
+    /* Redirect legacy URLs (the old Google Sites version that Google has indexed). */
+    (function () {
+      var path = (location.pathname || "").toLowerCase().replace(/\/+$/, "");
+      var seg = path.split("/").filter(Boolean).pop() || "";
+      var map = {
+        "home-page": "/",
+        "homepage": "/",
+        "home": "/",
+        "english": "/",
+        "en": "/",
+        "directories": "/pubblicazioni/",
+        "pubblicazioni": "/pubblicazioni/",
+        "publications": "/pubblicazioni/",
+        "riconoscimenti": "/riconoscimenti/",
+        "premi": "/riconoscimenti/",
+        "contatti": "/contatti/",
+        "contact": "/contatti/",
+        "contacts": "/contatti/"
+      };
+      var target = map[seg];
+      if (target && target !== location.pathname) {
+        location.replace(target);
+      }
+    })();
+  </script>
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/">Giorgio Papitto <span>· Poesia</span></a>
+      <nav aria-label="Navigazione principale">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/pubblicazioni/">Pubblicazioni</a></li>
+          <li><a href="/riconoscimenti/">Riconoscimenti</a></li>
+          <li><a href="/contatti/">Contatti</a></li>
+          <li><a class="is-external" href="https://www.giorgiopapitto.eu" target="_blank" rel="noopener">Scienza</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Cambia tema" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M22 12h-2.5M4.5 12H2M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8M18.4 18.4l-1.8-1.8M7.4 7.4 5.6 5.6"/></svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="error-page section">
+      <div>
+        <p class="error-page__code">404</p>
+        <h1>Pagina non trovata</h1>
+        <p>
+          La pagina che cerchi è stata spostata o non esiste più.
+          Il sito è stato rinnovato: forse trovi quello che cerchi qui sotto.
+        </p>
+        <p class="redirect-note">Se provieni da un vecchio link, ti reindirizzo automaticamente.</p>
+        <div class="hero__actions" style="justify-content:center; margin-top:2rem;">
+          <a class="btn" href="/">Torna alla home <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost" href="/pubblicazioni/">Pubblicazioni</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Giorgio Papitto</p>
+          <p class="footer-fine">Poesia — pubblicazioni e riconoscimenti.</p>
+        </div>
+        <ul class="footer-nav">
+          <li><a href="/">Home</a></li>
+          <li><a href="/pubblicazioni/">Pubblicazioni</a></li>
+          <li><a href="/riconoscimenti/">Riconoscimenti</a></li>
+          <li><a href="/contatti/">Contatti</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
